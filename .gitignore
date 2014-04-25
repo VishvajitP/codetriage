@@ -20,7 +20,6 @@
 .ruby-gemset
 
 
-.env
 dump.rdb
 
 # Code test coverage reports
@@ -30,3 +29,5 @@ dump.rdb
 /config/database.yml
 
 public/assets
+config.bat
+node_modules
