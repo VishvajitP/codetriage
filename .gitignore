@@ -20,7 +20,6 @@
 .ruby-gemset
 
 
-.env
 dump.rdb
 
 # Code test coverage reports
@@ -33,3 +32,5 @@ public/assets
 
 # ignore vendor/bundle
 vendor/bundle
+config.bat
+node_modules
